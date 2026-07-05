@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Node
+node_modules/
+
+# Build output
+dist/
+
+# Backend binary and env
+backend/aicodeium
+backend/.env
+
+# Python cache
+__pycache__/
+
+# Model files (must be retrained per machine)
+*.joblib
+
+# Local editor config
+.zed/
